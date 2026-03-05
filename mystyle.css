@@ -1,0 +1,37 @@
+#dv-bcn-bao-gia table{
+  /*border-collapse: collapse;*/
+}
+#dv-bcn-bao-gia td, #dv-bcn-khac td{
+  /*border: 1px solid black;*/
+  padding-top: 7px;
+  padding-bottom: 7px;
+}
+
+
+.pad-left-40{
+  padding-left: 40px;
+}
+.tabpage-bcn{
+  width: 100px;
+  cursor: pointer;
+  
+}
+.closeBtn {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background-color: #ff0000;
+    width: 30px;
+    height: 31px;
+    text-align: center;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    vertical-align: middle;
+    margin-bottom: 3px;
+}
+.bcn-bold{
+  font-weight: bold;
+  font-size: 20px;
+}
